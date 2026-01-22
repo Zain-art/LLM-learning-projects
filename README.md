@@ -149,3 +149,16 @@ If you find this project helpful, please consider:
 
 </div>
 
+```llm-project/
+├── app/
+│   ├── main.py
+│   ├── prompts/
+│   └── services/
+├── notebooks/
+├── tests/
+├── requirements.txt
+├── .env.example
+├── .gitignore
+└── README.md
+```
+

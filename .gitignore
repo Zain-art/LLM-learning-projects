@@ -1,0 +1,98 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# =========================
+# Environment variables / Secrets
+# =========================
+.env.*
+*.env
+secrets/
+config/secrets.yaml
+config/*.env
+
+# =========================
+# LLM / AI artifacts
+# =========================
+models/
+checkpoints/
+weights/
+*.ckpt
+*.bin
+*.pt
+*.pth
+*.safetensors
+tokenizers/
+
+# Embeddings / vector DBs
+vectorstore/
+chroma/
+faiss/
+milvus/
+qdrant/
+
+# =========================
+# Jupyter / Experiments
+# =========================
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# =========================
+# Logs & temp files
+# =========================
+logs/
+*.log
+tmp/
+temp/
+
+# =========================
+# Build / cache
+# =========================
+build/
+dist/
+*.egg-info/
+.cache/
+pip-wheel-metadata/
+
+# =========================
+# Framework-specific
+# =========================
+# FastAPI / Flask
+instance/
+*.db
+*.sqlite3
+
+# Streamlit
+.streamlit/secrets.toml
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Docker
+# =========================
+docker-data/
